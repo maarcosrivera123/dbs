@@ -6,4 +6,7 @@
   <packaging>pom</packaging>
   <name>dbs</name>
   <description>En este proyecto estudiamos diferentes tipo de  base de datos, ya sea las relacionales y no SQLs </description>
+  <modules>
+  	<module>objectorienteddbs</module>
+  </modules>
 </project>
